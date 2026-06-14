@@ -1,0 +1,58 @@
+---
+import Base from '../layouts/Base.astro';
+import { site, entityUrl } from '../site';
+const { companies, awards, certifications, talks, teaching, supervision } = site;
+const block = (items: typeof awards) => items.filter(Boolean);
+---
+<Base title="Experience" description="Affiliations, education, awards, certifications, talks and teaching.">
+  <h1>Experience &amp; recognition</h1>
+
+  <section>
+    <h2>Affiliations, partners &amp; clients</h2>
+    <div class="grid cols-2">
+      {companies.map((c) => (
+        <a class="card" href={entityUrl('company', c.slug)}>
+          <h3>{c.title}</h3>
+          {c.kind && <p class="muted" style="margin:.2rem 0 0;font-size:.88rem">{c.kind}{c.location ? ` · ${c.location}` : ''}</p>}
+          {c.summary && <p class="sum">{c.summary}</p>}
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <section>
+    <h2>Awards &amp; milestones</h2>
+    <ul class="chips" style="flex-direction:column;align-items:flex-start;gap:12px;list-style:none;padding:0">
+      {block(awards).map((a) => (
+        <li><a href={entityUrl('achievement', a.slug)} style="font-weight:600">{a.title}</a>{a.date && <span class="faint"> · {a.date}</span>}{a.summary && <p class="sum" style="margin:.15rem 0 0">{a.summary}</p>}</li>
+      ))}
+    </ul>
+  </section>
+
+  <section>
+    <h2>Talks &amp; tutorials</h2>
+    <ul style="list-style:none;padding:0;display:grid;gap:10px">
+      {block(talks).map((t) => (
+        <li><a href={entityUrl('achievement', t.slug)} style="font-weight:600">{t.title}</a>{t.date && <span class="faint"> · {t.date}</span>}</li>
+      ))}
+    </ul>
+  </section>
+
+  <section>
+    <h2>Teaching &amp; supervision</h2>
+    <ul style="list-style:none;padding:0;display:grid;gap:10px">
+      {[...block(teaching), ...block(supervision)].map((t) => (
+        <li><a href={entityUrl('achievement', t.slug)} style="font-weight:600">{t.title}</a></li>
+      ))}
+    </ul>
+  </section>
+
+  <section>
+    <h2>Certifications</h2>
+    <ul style="list-style:none;padding:0;display:grid;gap:10px">
+      {block(certifications).map((c) => (
+        <li><a href={entityUrl('achievement', c.slug)} style="font-weight:600">{c.title}</a>{c.date && <span class="faint"> · {c.date}</span>}</li>
+      ))}
+    </ul>
+  </section>
+</Base>

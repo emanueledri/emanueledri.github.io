@@ -1,0 +1,12 @@
+---
+import Base from '../layouts/Base.astro';
+import EntityCard from '../components/EntityCard.astro';
+import { site } from '../site';
+---
+<Base title="Skills" description="Technical skill areas and where they were applied.">
+  <h1>Skills</h1>
+  <p class="lead">Each skill links to the projects and publications where it was actually applied, with no isolated, course-only entries.</p>
+  <div class="grid cols-2" style="margin-top:1.5rem">
+    {site.skills.map((e) => <EntityCard entity={e} />)}
+  </div>
+</Base>

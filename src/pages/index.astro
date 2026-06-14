@@ -1,0 +1,77 @@
+---
+import Base from '../layouts/Base.astro';
+import EntityCard from '../components/EntityCard.astro';
+import { site, href, entityUrl } from '../site';
+
+const { profile, stats } = site;
+const statItems = [
+  { n: stats.publications, l: 'Publications & preprints' },
+  { n: stats.projects, l: 'Projects' },
+  { n: stats.partners, l: 'Partners & clients' },
+  { n: stats.skills, l: 'Skill areas' },
+  { n: stats.talks + stats.certifications, l: 'Talks & certifications' },
+];
+const featuredPubs = site.publications.slice(0, 4);
+const featuredProjects = ['quantum-credit-risk-analysis', 'quantum-derivative-pricing', 'lagrange-quantum-computer', 'qufi-quantum-fault-injector']
+  .map((s) => site.entities[s]).filter(Boolean);
+---
+<Base>
+  <section class="hero">
+    <p class="eyebrow">{profile.role} · {profile.affiliation}</p>
+    <h1>{profile.name}</h1>
+    <p class="affil">{profile.title}</p>
+    <p class="tagline">{profile.tagline}</p>
+  </section>
+
+  <div class="stats">
+    {statItems.map((s) => (
+      <div class="stat"><div class="n">{s.n}</div><div class="l">{s.l}</div></div>
+    ))}
+  </div>
+
+  <section>
+    {profile.bio.map((p) => <p class="lead" style="font-size:1.08rem">{p}</p>)}
+  </section>
+
+  <hr class="rule" />
+
+  <section>
+    <div class="section-head"><h2 style="margin-top:0">Selected publications</h2><a href={href('publications/')}>All {stats.publications} →</a></div>
+    <div>
+      {featuredPubs.map((p) => (
+        <div class="pub">
+          <div class="t">{p.displayTitle}</div>
+          <div class="meta">
+            {p.venue || p.year}{p.venue && p.year && !String(p.venue).includes(String(p.year)) ? ` · ${p.year}` : ''}
+            {' · '}<span class="badge role">{p.role}</span>
+            {p.doi && <> · <a href={`https://doi.org/${p.doi}`}>doi:{p.doi}</a></>}
+          </div>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head"><h2>Featured projects</h2><a href={href('projects/')}>All {stats.projects} →</a></div>
+    <div class="grid cols-2">
+      {featuredProjects.map((e) => <EntityCard entity={e} />)}
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head"><h2>Skills</h2><a href={href('skills/')}>Details →</a></div>
+    <div class="chips">
+      {site.skills.map((s) => (
+        <a class="chip" href={entityUrl('skill', s.slug)}><span class="dot skill"></span>{s.title}</a>
+      ))}
+    </div>
+  </section>
+
+  <hr class="rule" />
+
+  <section class="card" style="background:var(--accent-wash);border-color:var(--line)">
+    <h2 style="margin-top:0">Explore the knowledge graph</h2>
+    <p class="muted">This whole site is generated from a personal career knowledge graph: publications, projects, skills and partners, and how they connect.</p>
+    <p style="margin-bottom:0"><a href={href('graph/')}><strong>Open the interactive graph →</strong></a> &nbsp; or query it as <a class="mono" href={href('llms.txt')}>llms.txt</a> · <a class="mono" href={href('api/graph.json')}>graph.json</a></p>
+  </section>
+</Base>

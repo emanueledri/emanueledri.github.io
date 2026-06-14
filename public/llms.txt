@@ -1,0 +1,28 @@
+# Emanuele Dri
+
+> Quantum Computing Researcher, Senior Researcher at Fondazione LINKS · Torino, Italy. Turning industrial problems into running quantum prototypes, end-to-end.
+
+I am a quantum-computing researcher working at the intersection of quantum algorithms and real industrial problems, most of all in finance. Since November 2024 I have been a Senior Researcher at Fondazione LINKS in Turin; I hold a PhD in Computer and Control Engineering from Politecnico di Torino, awarded cum laude (research completed November 2024, thesis defended September 2025), where I also earned a PhD Quality Award.
+
+## Highlights
+- 12 peer-reviewed publications & preprints
+- 14 research/industry projects
+- 15 institutional partners & clients
+- 2 awards/milestones, 4 certifications, 2 talks/tutorials
+
+## Selected publications
+- Digital Quantum Reservoir Computing for ATM Time Series Prediction (arXiv:2606.04686) · Co-author (preprint)
+- Lagrange: Operating Italy's First Publicly-Accessible Quantum Computer for Research and Education (arXiv:2604.21695) · Co-author (preprint)
+- Three Ways to Share a QPU: Scheduling Strategies for Hybrid Quantum-HPC Applications (arXiv:2604.14955) · Co-author (preprint)
+- Autocallable Options Pricing with Integration-Based Exponential Amplitude Loading (IEEE International Conference on Quantum Computing and Engineering (QCE) 2025, pp. 2459–2469 · DOI 10.1109/QCE65121.2025.00267) doi:10.1109/QCE65121.2025.00267 · Co-author
+- Implementing Credit Risk Analysis with Quantum Singular Value Transformation (IEEE International Conference on Quantum Computing and Engineering (QCE) 2025, pp. 2228–2237 · DOI 10.1109/QCE65121.2025.00243) doi:10.1109/QCE65121.2025.00243 · Co-author
+- Quantum Amplitude Loading for Rainbow Options Pricing (IEEE International Conference on Quantum Computing and Engineering (QCE) 2024, pp. 211–220 · DOI 10.1109/QCE60285.2024.00034) doi:10.1109/QCE60285.2024.00034 · Co-author
+- Quantum Computing in Finance: The Intesa Sanpaolo Experience (IEEE Engineering Management Review, vol. 52, no. 2, pp. 9–15 · DOI 10.1109/EMR.2024.3373796) doi:10.1109/EMR.2024.3373796 · Co-author
+- Understanding Logical-Shift Error Propagation in Quanvolutional Neural Networks (IEEE Transactions on Quantum Engineering (TQE), vol. 5, 2024, Art. no. 3100914 · DOI 10.1109/TQE.2024.3372880) doi:10.1109/TQE.2024.3372880 · Co-author
+- A More General Quantum Credit Risk Analysis Framework (Entropy 2023, 25(4), 593, MDPI · DOI 10.3390/e25040593) doi:10.3390/e25040593 · First & corresponding author
+- Towards An End-To-End Approach For Quantum Principal Component Analysis (IEEE International Conference on Quantum Computing and Engineering (QCE / Quantum Week) 2023, pp. 4–9 · DOI 10.1109/QCE57702.2023.10175) doi:10.1109/QCE57702.2023.10175 · First author
+
+## Resources
+- Full machine-readable profile: https://emanuele-dri.github.io/llms-full.txt
+- Knowledge graph (JSON): https://emanuele-dri.github.io/api/graph.json
+- Human site: https://emanuele-dri.github.io/

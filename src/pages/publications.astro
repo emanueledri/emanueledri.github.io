@@ -1,0 +1,39 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../site';
+const pubs = site.publications;
+const byYear = new Map<number, typeof pubs>();
+for (const p of pubs) {
+  const y = p.year ?? 0;
+  if (!byYear.has(y)) byYear.set(y, []);
+  byYear.get(y)!.push(p);
+}
+const years = [...byYear.keys()].sort((a, b) => b - a);
+const kindLabel = { conference: 'Conference', journal: 'Journal', preprint: 'Preprint', tutorial: 'Tutorial' } as Record<string,string>;
+---
+<Base title="Publications" description="Peer-reviewed publications and preprints by Emanuele Dri.">
+  <h1>Publications</h1>
+  <p class="lead">{pubs.length} peer-reviewed papers and preprints in quantum finance, quantum machine learning, quantum-circuit reliability, and quantum-HPC infrastructure.</p>
+
+  {years.map((y) => (
+    <section>
+      <h2>{y || 'Other'}</h2>
+      {byYear.get(y)!.map((p) => (
+        <div class="pub">
+          <div class="t">{p.displayTitle}</div>
+          {p.authors && (
+            <div class="meta" set:html={p.authors
+              .replace(/[<>&]/g, (c) => ({ '<': '&lt;', '>': '&gt;', '&': '&amp;' }[c]!))
+              .replace(/(Emanuele Dri|\bDri\b)/g, '<strong>$1</strong>')} />
+          )}
+          <div class="meta">
+            <span class="badge role">{kindLabel[p.kind]}</span> · {p.role}
+            {p.venue && <> · {p.venue}</>}
+            {p.doi && <> · <a href={`https://doi.org/${p.doi}`}>doi:{p.doi}</a></>}
+          </div>
+          {p.summary && <p class="sum" style="margin-top:.4rem">{p.summary}</p>}
+        </div>
+      ))}
+    </section>
+  ))}
+</Base>

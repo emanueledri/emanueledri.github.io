@@ -1,0 +1,21 @@
+{
+  "name": "emanuele-dri-site",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Personal website + queryable knowledge graph for Emanuele Dri, generated from the career KB.",
+  "scripts": {
+    "gen": "node scripts/generate.mjs",
+    "dev": "astro dev",
+    "build": "astro build",
+    "rebuild": "node scripts/generate.mjs && astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "astro": "^5.6.1"
+  },
+  "devDependencies": {
+    "gray-matter": "^4.0.3"
+  }
+}

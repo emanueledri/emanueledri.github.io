@@ -1,0 +1,59 @@
+---
+import Base from '../../layouts/Base.astro';
+import { site, entityUrl, TYPE_LABEL } from '../../site';
+import type { Entity } from '../../site';
+
+export function getStaticPaths() {
+  return Object.values(site.entities).map((e: any) => ({
+    params: { type: e.type, slug: e.slug },
+    props: { entity: e as Entity },
+  }));
+}
+const { entity } = Astro.props as { entity: Entity };
+
+const order = ['project', 'publication', 'achievement', 'skill', 'company'];
+const groups: Record<string, typeof entity.connections> = {};
+for (const c of entity.connections) (groups[c.type] ??= []).push(c);
+const groupTitles: Record<string, string> = {
+  company: 'Affiliations & partners', project: 'Projects', skill: 'Skills', achievement: 'Achievements & publications',
+};
+const sortedTypes = Object.keys(groups).sort((a, b) => order.indexOf(a) - order.indexOf(b));
+
+const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
+const backMap: Record<string, { p: string; label: string }> = {
+  company: { p: 'experience/', label: '← Experience' },
+  project: { p: 'projects/', label: '← Projects' },
+  skill: { p: 'skills/', label: '← Skills' },
+  achievement: { p: 'experience/', label: '← Experience' },
+};
+const back = backMap[entity.type];
+---
+<Base title={entity.title} description={entity.summary || `${TYPE_LABEL[entity.type]}: ${entity.title}`}>
+  <p style="margin-bottom:1rem"><a href={`${BASE}/${back.p}`}>{back.label}</a></p>
+  <span class={`badge ${entity.type}`}>{TYPE_LABEL[entity.type] ?? entity.type}</span>
+  <h1 style="margin-top:.5rem">{entity.title}</h1>
+  {entity.role && <p class="muted"><strong>Role:</strong> {entity.role}</p>}
+  {entity.scope && <p class="muted"><strong>Scope:</strong> {entity.scope}</p>}
+  {entity.kind && <p class="muted">{entity.kind}{entity.location ? ` · ${entity.location}` : ''}</p>}
+  {entity.summary && <p class="lead">{entity.summary}</p>}
+
+  {entity.tags?.length > 0 && (
+    <div class="tags">{entity.tags.map((t) => <span class="tag">{t}</span>)}</div>
+  )}
+
+  <hr class="rule" />
+
+  <h2 style="margin-top:0">Connections <span class="faint" style="font-weight:400;font-size:1rem">({entity.connections.length})</span></h2>
+  {sortedTypes.map((t) => (
+    <section style="margin-bottom:1.4rem">
+      <h3 style="font-size:.85rem;text-transform:uppercase;letter-spacing:.04em;color:var(--ink-faint)">{groupTitles[t] ?? t}</h3>
+      <div class="chips">
+        {groups[t].sort((a, b) => a.title.localeCompare(b.title)).map((c) => (
+          <a class="chip" href={entityUrl(c.type, c.slug)}><span class={`dot ${c.type}`}></span>{c.title}</a>
+        ))}
+      </div>
+    </section>
+  ))}
+
+  <p style="margin-top:2rem"><a href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/graph/`}>↳ See this in the knowledge graph</a></p>
+</Base>

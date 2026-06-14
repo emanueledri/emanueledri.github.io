@@ -1,0 +1,16 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+.astro/
+
+# os / editor
+.DS_Store
+*.log
+.vscode/
+
+# IMPORTANT: the private KB must never live inside this repo.
+# This repo only contains the Astro app + the SCRUBBED generated dataset
+# (src/generated/site-data.json, public/llms*.txt, public/api/graph.json),
+# which are committed on purpose so CI can build without the KB.

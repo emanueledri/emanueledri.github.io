@@ -1,0 +1,1350 @@
+{
+  "nodes": [
+    {
+      "id": "cineca",
+      "label": "CINECA",
+      "type": "company",
+      "degree": 8
+    },
+    {
+      "id": "classiq-technologies",
+      "label": "Classiq Technologies",
+      "type": "company",
+      "degree": 7
+    },
+    {
+      "id": "credito-emiliano",
+      "label": "Credito Emiliano",
+      "type": "company",
+      "degree": 3
+    },
+    {
+      "id": "ensta",
+      "label": "ENSTA",
+      "type": "company",
+      "degree": 3
+    },
+    {
+      "id": "fincantieri",
+      "label": "Fincantieri",
+      "type": "company",
+      "degree": 6
+    },
+    {
+      "id": "fondazione-links",
+      "label": "Fondazione LINKS",
+      "type": "company",
+      "degree": 31
+    },
+    {
+      "id": "hes-so",
+      "label": "HES-SO",
+      "type": "company",
+      "degree": 5
+    },
+    {
+      "id": "ibm-italia",
+      "label": "IBM Italia",
+      "type": "company",
+      "degree": 9
+    },
+    {
+      "id": "inrim",
+      "label": "INRiM",
+      "type": "company",
+      "degree": 7
+    },
+    {
+      "id": "intesa-sanpaolo",
+      "label": "Intesa Sanpaolo",
+      "type": "company",
+      "degree": 16
+    },
+    {
+      "id": "politecnico-di-torino",
+      "label": "Politecnico di Torino",
+      "type": "company",
+      "degree": 45
+    },
+    {
+      "id": "reale-mutua",
+      "label": "Reale Mutua",
+      "type": "company",
+      "degree": 6
+    },
+    {
+      "id": "scenario-x",
+      "label": "SCENARIO X",
+      "type": "company",
+      "degree": 6
+    },
+    {
+      "id": "tim",
+      "label": "TIM",
+      "type": "company",
+      "degree": 4
+    },
+    {
+      "id": "toshiba-digital-solutions",
+      "label": "Toshiba Digital Solutions",
+      "type": "company",
+      "degree": 6
+    },
+    {
+      "id": "lagrange-quantum-computer",
+      "label": "Lagrange Quantum Computer",
+      "type": "project",
+      "degree": 13
+    },
+    {
+      "id": "qufi-quantum-fault-injector",
+      "label": "QuFI Quantum Fault Injector",
+      "type": "project",
+      "degree": 11
+    },
+    {
+      "id": "quantum-compilation-traineeship-at-ensta",
+      "label": "Quantum Compilation Traineeship at ENSTA",
+      "type": "project",
+      "degree": 6
+    },
+    {
+      "id": "quantum-computing-corporate-training",
+      "label": "Quantum Computing Corporate Training",
+      "type": "project",
+      "degree": 10
+    },
+    {
+      "id": "quantum-credit-risk-analysis",
+      "label": "Quantum Credit Risk Analysis",
+      "type": "project",
+      "degree": 15
+    },
+    {
+      "id": "quantum-derivative-pricing",
+      "label": "Quantum Derivative Pricing",
+      "type": "project",
+      "degree": 14
+    },
+    {
+      "id": "quantum-hpc-scheduling",
+      "label": "Quantum HPC Scheduling",
+      "type": "project",
+      "degree": 6
+    },
+    {
+      "id": "quantum-principal-component-analysis",
+      "label": "Quantum Principal Component Analysis",
+      "type": "project",
+      "degree": 9
+    },
+    {
+      "id": "quantum-reservoir-computing-for-finance",
+      "label": "Quantum Reservoir Computing for Finance",
+      "type": "project",
+      "degree": 7
+    },
+    {
+      "id": "reale-mutua-quantum-use-case",
+      "label": "Reale Mutua Quantum Use Case",
+      "type": "project",
+      "degree": 7
+    },
+    {
+      "id": "scenario-x-quantum-finance-consulting",
+      "label": "SCENARIO X Quantum Finance Consulting",
+      "type": "project",
+      "degree": 6
+    },
+    {
+      "id": "tim-quantum-computing-scouting",
+      "label": "TIM Quantum Computing Scouting",
+      "type": "project",
+      "degree": 3
+    },
+    {
+      "id": "teaching-at-politecnico-di-torino",
+      "label": "Teaching at Politecnico di Torino",
+      "type": "project",
+      "degree": 10
+    },
+    {
+      "id": "toshiba-quantum-inspired-portfolio-optimization",
+      "label": "Toshiba Quantum-Inspired Portfolio Optimization",
+      "type": "project",
+      "degree": 6
+    },
+    {
+      "id": "classiq",
+      "label": "Classiq",
+      "type": "skill",
+      "degree": 7
+    },
+    {
+      "id": "qiskit",
+      "label": "Qiskit",
+      "type": "skill",
+      "degree": 16
+    },
+    {
+      "id": "quantum-amplitude-estimation",
+      "label": "Quantum Amplitude Estimation",
+      "type": "skill",
+      "degree": 8
+    },
+    {
+      "id": "quantum-computing",
+      "label": "Quantum Computing",
+      "type": "skill",
+      "degree": 35
+    },
+    {
+      "id": "quantum-finance",
+      "label": "Quantum Finance",
+      "type": "skill",
+      "degree": 20
+    },
+    {
+      "id": "quantum-machine-learning",
+      "label": "Quantum Machine Learning",
+      "type": "skill",
+      "degree": 9
+    },
+    {
+      "id": "quantum-reliability",
+      "label": "Quantum Reliability",
+      "type": "skill",
+      "degree": 7
+    },
+    {
+      "id": "quantum-hpc-integration",
+      "label": "Quantum-HPC Integration",
+      "type": "skill",
+      "degree": 7
+    },
+    {
+      "id": "teaching",
+      "label": "Teaching",
+      "type": "skill",
+      "degree": 14
+    },
+    {
+      "id": "autocallable-options-qce-2025-publication",
+      "label": "Autocallable Options QCE 2025 Publication",
+      "type": "achievement",
+      "degree": 5
+    },
+    {
+      "id": "circuit-cutting-reliability-iolts-2022-publication",
+      "label": "Circuit Cutting Reliability IOLTS 2022 Publication",
+      "type": "achievement",
+      "degree": 5
+    },
+    {
+      "id": "credit-risk-qsvt-qce-2025-publication",
+      "label": "Credit Risk QSVT QCE 2025 Publication",
+      "type": "achievement",
+      "degree": 6
+    },
+    {
+      "id": "ibm-qiskit-developer-certification",
+      "label": "IBM Qiskit Developer Certification",
+      "type": "achievement",
+      "degree": 2
+    },
+    {
+      "id": "lagrange-arxiv-2026",
+      "label": "Lagrange arXiv 2026",
+      "type": "achievement",
+      "degree": 4
+    },
+    {
+      "id": "msc-thesis-supervision",
+      "label": "MSc Thesis Supervision",
+      "type": "achievement",
+      "degree": 6
+    },
+    {
+      "id": "officine-credem-invited-talk",
+      "label": "Officine Credem Invited Talk",
+      "type": "achievement",
+      "degree": 2
+    },
+    {
+      "id": "phd-quality-award-2024",
+      "label": "PhD Quality Award 2024",
+      "type": "achievement",
+      "degree": 2
+    },
+    {
+      "id": "phd-in-quantum-computing",
+      "label": "PhD in Quantum Computing",
+      "type": "achievement",
+      "degree": 7
+    },
+    {
+      "id": "qc-in-finance-isp-experience-publication",
+      "label": "QC in Finance ISP Experience Publication",
+      "type": "achievement",
+      "degree": 5
+    },
+    {
+      "id": "qnn-error-propagation-tqe-2024-publication",
+      "label": "QNN Error Propagation TQE 2024 Publication",
+      "type": "achievement",
+      "degree": 4
+    },
+    {
+      "id": "qiskit-advocate",
+      "label": "Qiskit Advocate",
+      "type": "achievement",
+      "degree": 3
+    },
+    {
+      "id": "qiskit-global-summer-school-2022",
+      "label": "Qiskit Global Summer School 2022",
+      "type": "achievement",
+      "degree": 4
+    },
+    {
+      "id": "qufi-dsn-2022-publication",
+      "label": "QuFI DSN 2022 Publication",
+      "type": "achievement",
+      "degree": 3
+    },
+    {
+      "id": "quantum-cra-framework-publication",
+      "label": "Quantum CRA Framework Publication",
+      "type": "achievement",
+      "degree": 5
+    },
+    {
+      "id": "quantum-computing-reliability-tutorial-dsn-s-2023",
+      "label": "Quantum Computing Reliability Tutorial DSN-S 2023",
+      "type": "achievement",
+      "degree": 3
+    },
+    {
+      "id": "quantum-pca-qce-2023-publication",
+      "label": "Quantum PCA QCE 2023 Publication",
+      "type": "achievement",
+      "degree": 4
+    },
+    {
+      "id": "quantum-reservoir-computing-atm-arxiv-2026",
+      "label": "Quantum Reservoir Computing ATM arXiv 2026",
+      "type": "achievement",
+      "degree": 3
+    },
+    {
+      "id": "rainbow-options-qce-2024-publication",
+      "label": "Rainbow Options QCE 2024 Publication",
+      "type": "achievement",
+      "degree": 4
+    },
+    {
+      "id": "teaching-excellence-at-politecnico",
+      "label": "Teaching Excellence at Politecnico",
+      "type": "achievement",
+      "degree": 2
+    },
+    {
+      "id": "three-ways-to-share-a-qpu-arxiv-2026",
+      "label": "Three Ways to Share a QPU arXiv 2026",
+      "type": "achievement",
+      "degree": 3
+    },
+    {
+      "id": "womanium-quantum-hardware-certificate",
+      "label": "Womanium Quantum Hardware Certificate",
+      "type": "achievement",
+      "degree": 2
+    }
+  ],
+  "edges": [
+    {
+      "source": "cineca",
+      "target": "quantum-derivative-pricing"
+    },
+    {
+      "source": "cineca",
+      "target": "autocallable-options-qce-2025-publication"
+    },
+    {
+      "source": "cineca",
+      "target": "three-ways-to-share-a-qpu-arxiv-2026"
+    },
+    {
+      "source": "cineca",
+      "target": "quantum-hpc-scheduling"
+    },
+    {
+      "source": "cineca",
+      "target": "lagrange-quantum-computer"
+    },
+    {
+      "source": "cineca",
+      "target": "quantum-hpc-integration"
+    },
+    {
+      "source": "cineca",
+      "target": "quantum-computing"
+    },
+    {
+      "source": "classiq-technologies",
+      "target": "quantum-derivative-pricing"
+    },
+    {
+      "source": "classiq-technologies",
+      "target": "rainbow-options-qce-2024-publication"
+    },
+    {
+      "source": "classiq-technologies",
+      "target": "autocallable-options-qce-2025-publication"
+    },
+    {
+      "source": "classiq-technologies",
+      "target": "classiq"
+    },
+    {
+      "source": "credito-emiliano",
+      "target": "officine-credem-invited-talk"
+    },
+    {
+      "source": "credito-emiliano",
+      "target": "quantum-finance"
+    },
+    {
+      "source": "credito-emiliano",
+      "target": "teaching"
+    },
+    {
+      "source": "ensta",
+      "target": "politecnico-di-torino"
+    },
+    {
+      "source": "ensta",
+      "target": "quantum-compilation-traineeship-at-ensta"
+    },
+    {
+      "source": "ensta",
+      "target": "quantum-computing"
+    },
+    {
+      "source": "fincantieri",
+      "target": "fondazione-links"
+    },
+    {
+      "source": "fincantieri",
+      "target": "politecnico-di-torino"
+    },
+    {
+      "source": "fincantieri",
+      "target": "lagrange-quantum-computer"
+    },
+    {
+      "source": "fincantieri",
+      "target": "quantum-computing-corporate-training"
+    },
+    {
+      "source": "fincantieri",
+      "target": "teaching"
+    },
+    {
+      "source": "fincantieri",
+      "target": "quantum-computing"
+    },
+    {
+      "source": "fondazione-links",
+      "target": "politecnico-di-torino"
+    },
+    {
+      "source": "fondazione-links",
+      "target": "intesa-sanpaolo"
+    },
+    {
+      "source": "fondazione-links",
+      "target": "classiq-technologies"
+    },
+    {
+      "source": "fondazione-links",
+      "target": "quantum-derivative-pricing"
+    },
+    {
+      "source": "fondazione-links",
+      "target": "autocallable-options-qce-2025-publication"
+    },
+    {
+      "source": "fondazione-links",
+      "target": "quantum-credit-risk-analysis"
+    },
+    {
+      "source": "fondazione-links",
+      "target": "credit-risk-qsvt-qce-2025-publication"
+    },
+    {
+      "source": "fondazione-links",
+      "target": "quantum-hpc-scheduling"
+    },
+    {
+      "source": "fondazione-links",
+      "target": "three-ways-to-share-a-qpu-arxiv-2026"
+    },
+    {
+      "source": "fondazione-links",
+      "target": "lagrange-quantum-computer"
+    },
+    {
+      "source": "fondazione-links",
+      "target": "lagrange-arxiv-2026"
+    },
+    {
+      "source": "fondazione-links",
+      "target": "quantum-reservoir-computing-for-finance"
+    },
+    {
+      "source": "fondazione-links",
+      "target": "quantum-reservoir-computing-atm-arxiv-2026"
+    },
+    {
+      "source": "fondazione-links",
+      "target": "reale-mutua-quantum-use-case"
+    },
+    {
+      "source": "fondazione-links",
+      "target": "reale-mutua"
+    },
+    {
+      "source": "fondazione-links",
+      "target": "toshiba-quantum-inspired-portfolio-optimization"
+    },
+    {
+      "source": "fondazione-links",
+      "target": "scenario-x"
+    },
+    {
+      "source": "fondazione-links",
+      "target": "toshiba-digital-solutions"
+    },
+    {
+      "source": "fondazione-links",
+      "target": "quantum-computing-corporate-training"
+    },
+    {
+      "source": "fondazione-links",
+      "target": "hes-so"
+    },
+    {
+      "source": "fondazione-links",
+      "target": "inrim"
+    },
+    {
+      "source": "fondazione-links",
+      "target": "quantum-finance"
+    },
+    {
+      "source": "fondazione-links",
+      "target": "quantum-computing"
+    },
+    {
+      "source": "fondazione-links",
+      "target": "classiq"
+    },
+    {
+      "source": "fondazione-links",
+      "target": "quantum-hpc-integration"
+    },
+    {
+      "source": "fondazione-links",
+      "target": "quantum-machine-learning"
+    },
+    {
+      "source": "fondazione-links",
+      "target": "teaching"
+    },
+    {
+      "source": "hes-so",
+      "target": "lagrange-quantum-computer"
+    },
+    {
+      "source": "hes-so",
+      "target": "quantum-computing-corporate-training"
+    },
+    {
+      "source": "hes-so",
+      "target": "teaching"
+    },
+    {
+      "source": "hes-so",
+      "target": "quantum-computing"
+    },
+    {
+      "source": "ibm-italia",
+      "target": "quantum-credit-risk-analysis"
+    },
+    {
+      "source": "ibm-italia",
+      "target": "quantum-cra-framework-publication"
+    },
+    {
+      "source": "ibm-italia",
+      "target": "quantum-principal-component-analysis"
+    },
+    {
+      "source": "ibm-italia",
+      "target": "quantum-pca-qce-2023-publication"
+    },
+    {
+      "source": "ibm-italia",
+      "target": "quantum-computing"
+    },
+    {
+      "source": "ibm-italia",
+      "target": "qiskit"
+    },
+    {
+      "source": "inrim",
+      "target": "politecnico-di-torino"
+    },
+    {
+      "source": "inrim",
+      "target": "lagrange-quantum-computer"
+    },
+    {
+      "source": "inrim",
+      "target": "lagrange-arxiv-2026"
+    },
+    {
+      "source": "inrim",
+      "target": "quantum-computing-corporate-training"
+    },
+    {
+      "source": "inrim",
+      "target": "quantum-computing"
+    },
+    {
+      "source": "inrim",
+      "target": "quantum-hpc-integration"
+    },
+    {
+      "source": "intesa-sanpaolo",
+      "target": "qc-in-finance-isp-experience-publication"
+    },
+    {
+      "source": "intesa-sanpaolo",
+      "target": "quantum-credit-risk-analysis"
+    },
+    {
+      "source": "intesa-sanpaolo",
+      "target": "quantum-cra-framework-publication"
+    },
+    {
+      "source": "intesa-sanpaolo",
+      "target": "quantum-principal-component-analysis"
+    },
+    {
+      "source": "intesa-sanpaolo",
+      "target": "quantum-derivative-pricing"
+    },
+    {
+      "source": "intesa-sanpaolo",
+      "target": "classiq-technologies"
+    },
+    {
+      "source": "intesa-sanpaolo",
+      "target": "rainbow-options-qce-2024-publication"
+    },
+    {
+      "source": "intesa-sanpaolo",
+      "target": "autocallable-options-qce-2025-publication"
+    },
+    {
+      "source": "intesa-sanpaolo",
+      "target": "credit-risk-qsvt-qce-2025-publication"
+    },
+    {
+      "source": "intesa-sanpaolo",
+      "target": "quantum-reservoir-computing-for-finance"
+    },
+    {
+      "source": "intesa-sanpaolo",
+      "target": "quantum-reservoir-computing-atm-arxiv-2026"
+    },
+    {
+      "source": "intesa-sanpaolo",
+      "target": "quantum-finance"
+    },
+    {
+      "source": "politecnico-di-torino",
+      "target": "phd-in-quantum-computing"
+    },
+    {
+      "source": "politecnico-di-torino",
+      "target": "qufi-quantum-fault-injector"
+    },
+    {
+      "source": "politecnico-di-torino",
+      "target": "qufi-dsn-2022-publication"
+    },
+    {
+      "source": "politecnico-di-torino",
+      "target": "circuit-cutting-reliability-iolts-2022-publication"
+    },
+    {
+      "source": "politecnico-di-torino",
+      "target": "qnn-error-propagation-tqe-2024-publication"
+    },
+    {
+      "source": "politecnico-di-torino",
+      "target": "quantum-credit-risk-analysis"
+    },
+    {
+      "source": "politecnico-di-torino",
+      "target": "quantum-cra-framework-publication"
+    },
+    {
+      "source": "politecnico-di-torino",
+      "target": "quantum-principal-component-analysis"
+    },
+    {
+      "source": "politecnico-di-torino",
+      "target": "quantum-pca-qce-2023-publication"
+    },
+    {
+      "source": "politecnico-di-torino",
+      "target": "quantum-derivative-pricing"
+    },
+    {
+      "source": "politecnico-di-torino",
+      "target": "rainbow-options-qce-2024-publication"
+    },
+    {
+      "source": "politecnico-di-torino",
+      "target": "qc-in-finance-isp-experience-publication"
+    },
+    {
+      "source": "politecnico-di-torino",
+      "target": "quantum-computing-reliability-tutorial-dsn-s-2023"
+    },
+    {
+      "source": "politecnico-di-torino",
+      "target": "lagrange-quantum-computer"
+    },
+    {
+      "source": "politecnico-di-torino",
+      "target": "tim-quantum-computing-scouting"
+    },
+    {
+      "source": "politecnico-di-torino",
+      "target": "teaching-at-politecnico-di-torino"
+    },
+    {
+      "source": "politecnico-di-torino",
+      "target": "teaching-excellence-at-politecnico"
+    },
+    {
+      "source": "politecnico-di-torino",
+      "target": "msc-thesis-supervision"
+    },
+    {
+      "source": "politecnico-di-torino",
+      "target": "quantum-compilation-traineeship-at-ensta"
+    },
+    {
+      "source": "politecnico-di-torino",
+      "target": "phd-quality-award-2024"
+    },
+    {
+      "source": "politecnico-di-torino",
+      "target": "qiskit-global-summer-school-2022"
+    },
+    {
+      "source": "politecnico-di-torino",
+      "target": "ibm-qiskit-developer-certification"
+    },
+    {
+      "source": "politecnico-di-torino",
+      "target": "qiskit-advocate"
+    },
+    {
+      "source": "politecnico-di-torino",
+      "target": "womanium-quantum-hardware-certificate"
+    },
+    {
+      "source": "politecnico-di-torino",
+      "target": "cineca"
+    },
+    {
+      "source": "politecnico-di-torino",
+      "target": "intesa-sanpaolo"
+    },
+    {
+      "source": "politecnico-di-torino",
+      "target": "ibm-italia"
+    },
+    {
+      "source": "politecnico-di-torino",
+      "target": "classiq-technologies"
+    },
+    {
+      "source": "politecnico-di-torino",
+      "target": "tim"
+    },
+    {
+      "source": "politecnico-di-torino",
+      "target": "quantum-computing"
+    },
+    {
+      "source": "politecnico-di-torino",
+      "target": "qiskit"
+    },
+    {
+      "source": "politecnico-di-torino",
+      "target": "classiq"
+    },
+    {
+      "source": "politecnico-di-torino",
+      "target": "quantum-amplitude-estimation"
+    },
+    {
+      "source": "politecnico-di-torino",
+      "target": "quantum-finance"
+    },
+    {
+      "source": "politecnico-di-torino",
+      "target": "quantum-reliability"
+    },
+    {
+      "source": "politecnico-di-torino",
+      "target": "quantum-machine-learning"
+    },
+    {
+      "source": "politecnico-di-torino",
+      "target": "teaching"
+    },
+    {
+      "source": "reale-mutua",
+      "target": "ibm-italia"
+    },
+    {
+      "source": "reale-mutua",
+      "target": "politecnico-di-torino"
+    },
+    {
+      "source": "reale-mutua",
+      "target": "reale-mutua-quantum-use-case"
+    },
+    {
+      "source": "reale-mutua",
+      "target": "quantum-computing"
+    },
+    {
+      "source": "reale-mutua",
+      "target": "quantum-finance"
+    },
+    {
+      "source": "scenario-x",
+      "target": "toshiba-digital-solutions"
+    },
+    {
+      "source": "scenario-x",
+      "target": "scenario-x-quantum-finance-consulting"
+    },
+    {
+      "source": "scenario-x",
+      "target": "toshiba-quantum-inspired-portfolio-optimization"
+    },
+    {
+      "source": "scenario-x",
+      "target": "quantum-finance"
+    },
+    {
+      "source": "scenario-x",
+      "target": "quantum-computing"
+    },
+    {
+      "source": "tim",
+      "target": "tim-quantum-computing-scouting"
+    },
+    {
+      "source": "tim",
+      "target": "quantum-computing"
+    },
+    {
+      "source": "toshiba-digital-solutions",
+      "target": "toshiba-quantum-inspired-portfolio-optimization"
+    },
+    {
+      "source": "toshiba-digital-solutions",
+      "target": "quantum-finance"
+    },
+    {
+      "source": "toshiba-digital-solutions",
+      "target": "quantum-computing"
+    },
+    {
+      "source": "lagrange-quantum-computer",
+      "target": "quantum-computing-corporate-training"
+    },
+    {
+      "source": "lagrange-quantum-computer",
+      "target": "msc-thesis-supervision"
+    },
+    {
+      "source": "lagrange-quantum-computer",
+      "target": "lagrange-arxiv-2026"
+    },
+    {
+      "source": "lagrange-quantum-computer",
+      "target": "quantum-hpc-scheduling"
+    },
+    {
+      "source": "lagrange-quantum-computer",
+      "target": "quantum-hpc-integration"
+    },
+    {
+      "source": "lagrange-quantum-computer",
+      "target": "quantum-computing"
+    },
+    {
+      "source": "qufi-quantum-fault-injector",
+      "target": "circuit-cutting-reliability-iolts-2022-publication"
+    },
+    {
+      "source": "qufi-quantum-fault-injector",
+      "target": "qnn-error-propagation-tqe-2024-publication"
+    },
+    {
+      "source": "qufi-quantum-fault-injector",
+      "target": "quantum-machine-learning"
+    },
+    {
+      "source": "qufi-quantum-fault-injector",
+      "target": "qufi-dsn-2022-publication"
+    },
+    {
+      "source": "qufi-quantum-fault-injector",
+      "target": "quantum-credit-risk-analysis"
+    },
+    {
+      "source": "qufi-quantum-fault-injector",
+      "target": "quantum-reliability"
+    },
+    {
+      "source": "qufi-quantum-fault-injector",
+      "target": "quantum-computing"
+    },
+    {
+      "source": "qufi-quantum-fault-injector",
+      "target": "qiskit"
+    },
+    {
+      "source": "quantum-compilation-traineeship-at-ensta",
+      "target": "quantum-credit-risk-analysis"
+    },
+    {
+      "source": "quantum-compilation-traineeship-at-ensta",
+      "target": "quantum-derivative-pricing"
+    },
+    {
+      "source": "quantum-compilation-traineeship-at-ensta",
+      "target": "quantum-computing"
+    },
+    {
+      "source": "quantum-compilation-traineeship-at-ensta",
+      "target": "quantum-amplitude-estimation"
+    },
+    {
+      "source": "quantum-computing-corporate-training",
+      "target": "politecnico-di-torino"
+    },
+    {
+      "source": "quantum-computing-corporate-training",
+      "target": "teaching-at-politecnico-di-torino"
+    },
+    {
+      "source": "quantum-computing-corporate-training",
+      "target": "teaching"
+    },
+    {
+      "source": "quantum-computing-corporate-training",
+      "target": "quantum-computing"
+    },
+    {
+      "source": "quantum-computing-corporate-training",
+      "target": "quantum-hpc-integration"
+    },
+    {
+      "source": "quantum-credit-risk-analysis",
+      "target": "credit-risk-qsvt-qce-2025-publication"
+    },
+    {
+      "source": "quantum-credit-risk-analysis",
+      "target": "quantum-cra-framework-publication"
+    },
+    {
+      "source": "quantum-credit-risk-analysis",
+      "target": "quantum-computing"
+    },
+    {
+      "source": "quantum-credit-risk-analysis",
+      "target": "qiskit"
+    },
+    {
+      "source": "quantum-credit-risk-analysis",
+      "target": "quantum-amplitude-estimation"
+    },
+    {
+      "source": "quantum-credit-risk-analysis",
+      "target": "quantum-finance"
+    },
+    {
+      "source": "quantum-derivative-pricing",
+      "target": "rainbow-options-qce-2024-publication"
+    },
+    {
+      "source": "quantum-derivative-pricing",
+      "target": "autocallable-options-qce-2025-publication"
+    },
+    {
+      "source": "quantum-derivative-pricing",
+      "target": "quantum-finance"
+    },
+    {
+      "source": "quantum-derivative-pricing",
+      "target": "quantum-amplitude-estimation"
+    },
+    {
+      "source": "quantum-derivative-pricing",
+      "target": "classiq"
+    },
+    {
+      "source": "quantum-derivative-pricing",
+      "target": "quantum-computing"
+    },
+    {
+      "source": "quantum-hpc-scheduling",
+      "target": "three-ways-to-share-a-qpu-arxiv-2026"
+    },
+    {
+      "source": "quantum-hpc-scheduling",
+      "target": "quantum-hpc-integration"
+    },
+    {
+      "source": "quantum-hpc-scheduling",
+      "target": "quantum-computing"
+    },
+    {
+      "source": "quantum-principal-component-analysis",
+      "target": "quantum-pca-qce-2023-publication"
+    },
+    {
+      "source": "quantum-principal-component-analysis",
+      "target": "quantum-machine-learning"
+    },
+    {
+      "source": "quantum-principal-component-analysis",
+      "target": "quantum-computing"
+    },
+    {
+      "source": "quantum-principal-component-analysis",
+      "target": "qiskit"
+    },
+    {
+      "source": "quantum-principal-component-analysis",
+      "target": "quantum-finance"
+    },
+    {
+      "source": "quantum-reservoir-computing-for-finance",
+      "target": "lagrange-quantum-computer"
+    },
+    {
+      "source": "quantum-reservoir-computing-for-finance",
+      "target": "quantum-reservoir-computing-atm-arxiv-2026"
+    },
+    {
+      "source": "quantum-reservoir-computing-for-finance",
+      "target": "quantum-machine-learning"
+    },
+    {
+      "source": "quantum-reservoir-computing-for-finance",
+      "target": "quantum-finance"
+    },
+    {
+      "source": "quantum-reservoir-computing-for-finance",
+      "target": "quantum-computing"
+    },
+    {
+      "source": "reale-mutua-quantum-use-case",
+      "target": "ibm-italia"
+    },
+    {
+      "source": "reale-mutua-quantum-use-case",
+      "target": "politecnico-di-torino"
+    },
+    {
+      "source": "reale-mutua-quantum-use-case",
+      "target": "quantum-computing"
+    },
+    {
+      "source": "reale-mutua-quantum-use-case",
+      "target": "quantum-finance"
+    },
+    {
+      "source": "reale-mutua-quantum-use-case",
+      "target": "qiskit"
+    },
+    {
+      "source": "scenario-x-quantum-finance-consulting",
+      "target": "fondazione-links"
+    },
+    {
+      "source": "scenario-x-quantum-finance-consulting",
+      "target": "toshiba-digital-solutions"
+    },
+    {
+      "source": "scenario-x-quantum-finance-consulting",
+      "target": "toshiba-quantum-inspired-portfolio-optimization"
+    },
+    {
+      "source": "scenario-x-quantum-finance-consulting",
+      "target": "quantum-finance"
+    },
+    {
+      "source": "scenario-x-quantum-finance-consulting",
+      "target": "quantum-computing"
+    },
+    {
+      "source": "tim-quantum-computing-scouting",
+      "target": "quantum-computing"
+    },
+    {
+      "source": "teaching-at-politecnico-di-torino",
+      "target": "intesa-sanpaolo"
+    },
+    {
+      "source": "teaching-at-politecnico-di-torino",
+      "target": "tim"
+    },
+    {
+      "source": "teaching-at-politecnico-di-torino",
+      "target": "fondazione-links"
+    },
+    {
+      "source": "teaching-at-politecnico-di-torino",
+      "target": "msc-thesis-supervision"
+    },
+    {
+      "source": "teaching-at-politecnico-di-torino",
+      "target": "teaching-excellence-at-politecnico"
+    },
+    {
+      "source": "teaching-at-politecnico-di-torino",
+      "target": "teaching"
+    },
+    {
+      "source": "teaching-at-politecnico-di-torino",
+      "target": "quantum-computing"
+    },
+    {
+      "source": "teaching-at-politecnico-di-torino",
+      "target": "qiskit"
+    },
+    {
+      "source": "toshiba-quantum-inspired-portfolio-optimization",
+      "target": "quantum-finance"
+    },
+    {
+      "source": "toshiba-quantum-inspired-portfolio-optimization",
+      "target": "quantum-computing"
+    },
+    {
+      "source": "classiq",
+      "target": "quantum-computing"
+    },
+    {
+      "source": "classiq",
+      "target": "quantum-finance"
+    },
+    {
+      "source": "classiq",
+      "target": "qiskit"
+    },
+    {
+      "source": "qiskit",
+      "target": "qiskit-global-summer-school-2022"
+    },
+    {
+      "source": "qiskit",
+      "target": "ibm-qiskit-developer-certification"
+    },
+    {
+      "source": "qiskit",
+      "target": "qiskit-advocate"
+    },
+    {
+      "source": "qiskit",
+      "target": "quantum-computing"
+    },
+    {
+      "source": "qiskit",
+      "target": "quantum-amplitude-estimation"
+    },
+    {
+      "source": "qiskit",
+      "target": "quantum-reliability"
+    },
+    {
+      "source": "qiskit",
+      "target": "quantum-machine-learning"
+    },
+    {
+      "source": "quantum-amplitude-estimation",
+      "target": "quantum-computing"
+    },
+    {
+      "source": "quantum-amplitude-estimation",
+      "target": "quantum-finance"
+    },
+    {
+      "source": "quantum-computing",
+      "target": "quantum-finance"
+    },
+    {
+      "source": "quantum-computing",
+      "target": "quantum-reliability"
+    },
+    {
+      "source": "quantum-computing",
+      "target": "quantum-machine-learning"
+    },
+    {
+      "source": "quantum-computing",
+      "target": "quantum-hpc-integration"
+    },
+    {
+      "source": "quantum-finance",
+      "target": "credit-risk-qsvt-qce-2025-publication"
+    },
+    {
+      "source": "quantum-finance",
+      "target": "qc-in-finance-isp-experience-publication"
+    },
+    {
+      "source": "quantum-finance",
+      "target": "quantum-machine-learning"
+    },
+    {
+      "source": "quantum-machine-learning",
+      "target": "quantum-reliability"
+    },
+    {
+      "source": "quantum-reliability",
+      "target": "circuit-cutting-reliability-iolts-2022-publication"
+    },
+    {
+      "source": "quantum-reliability",
+      "target": "qnn-error-propagation-tqe-2024-publication"
+    },
+    {
+      "source": "teaching",
+      "target": "msc-thesis-supervision"
+    },
+    {
+      "source": "teaching",
+      "target": "quantum-computing-reliability-tutorial-dsn-s-2023"
+    },
+    {
+      "source": "teaching",
+      "target": "officine-credem-invited-talk"
+    },
+    {
+      "source": "teaching",
+      "target": "qc-in-finance-isp-experience-publication"
+    },
+    {
+      "source": "teaching",
+      "target": "quantum-computing"
+    },
+    {
+      "source": "teaching",
+      "target": "qiskit"
+    },
+    {
+      "source": "circuit-cutting-reliability-iolts-2022-publication",
+      "target": "qufi-dsn-2022-publication"
+    },
+    {
+      "source": "circuit-cutting-reliability-iolts-2022-publication",
+      "target": "qnn-error-propagation-tqe-2024-publication"
+    },
+    {
+      "source": "credit-risk-qsvt-qce-2025-publication",
+      "target": "quantum-cra-framework-publication"
+    },
+    {
+      "source": "lagrange-arxiv-2026",
+      "target": "politecnico-di-torino"
+    },
+    {
+      "source": "msc-thesis-supervision",
+      "target": "quantum-derivative-pricing"
+    },
+    {
+      "source": "msc-thesis-supervision",
+      "target": "quantum-amplitude-estimation"
+    },
+    {
+      "source": "phd-quality-award-2024",
+      "target": "phd-in-quantum-computing"
+    },
+    {
+      "source": "phd-in-quantum-computing",
+      "target": "credit-risk-qsvt-qce-2025-publication"
+    },
+    {
+      "source": "phd-in-quantum-computing",
+      "target": "quantum-derivative-pricing"
+    },
+    {
+      "source": "phd-in-quantum-computing",
+      "target": "fondazione-links"
+    },
+    {
+      "source": "phd-in-quantum-computing",
+      "target": "quantum-credit-risk-analysis"
+    },
+    {
+      "source": "phd-in-quantum-computing",
+      "target": "quantum-principal-component-analysis"
+    },
+    {
+      "source": "qc-in-finance-isp-experience-publication",
+      "target": "quantum-credit-risk-analysis"
+    },
+    {
+      "source": "qiskit-advocate",
+      "target": "teaching"
+    },
+    {
+      "source": "qiskit-global-summer-school-2022",
+      "target": "quantum-credit-risk-analysis"
+    },
+    {
+      "source": "qiskit-global-summer-school-2022",
+      "target": "qufi-quantum-fault-injector"
+    },
+    {
+      "source": "quantum-computing-reliability-tutorial-dsn-s-2023",
+      "target": "qufi-quantum-fault-injector"
+    },
+    {
+      "source": "quantum-pca-qce-2023-publication",
+      "target": "intesa-sanpaolo"
+    },
+    {
+      "source": "womanium-quantum-hardware-certificate",
+      "target": "quantum-computing"
+    }
+  ]
+}

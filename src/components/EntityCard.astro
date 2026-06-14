@@ -1,0 +1,15 @@
+---
+import { entityUrl } from '../site';
+import type { Entity } from '../site';
+interface Props { entity: Entity; showType?: boolean }
+const { entity, showType = false } = Astro.props;
+---
+<a class="card" href={entityUrl(entity.type, entity.slug)}>
+  {showType && <span class={`badge ${entity.type}`}>{entity.type}</span>}
+  <h3 style="margin-top:.4rem">{entity.title}</h3>
+  {entity.role && <p class="muted" style="margin:.2rem 0 0;font-size:.9rem"><strong>{entity.role}</strong></p>}
+  {entity.summary && <p class="sum">{entity.summary}</p>}
+  {entity.connections && entity.connections.length > 0 && (
+    <p class="faint" style="margin:.6rem 0 0;font-size:.8rem">{entity.connections.length} connections</p>
+  )}
+</a>

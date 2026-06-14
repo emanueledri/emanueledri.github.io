@@ -1,0 +1,210 @@
+---
+import Base from '../layouts/Base.astro';
+import { href } from '../site';
+const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+<Base title="Knowledge graph" description="Interactive knowledge graph of publications, projects, skills and partners." wide={true}>
+  <h1>Knowledge graph</h1>
+  <p class="lead">Every node is a project, publication, skill or partner; every edge is a real connection in my work. Drag to explore, scroll to zoom, click a node to open its page.</p>
+
+  <div class="graph-controls">
+    <input type="search" id="graph-search" placeholder="Filter nodes (e.g. credit risk, Qiskit)…" autocomplete="off" />
+    <div class="legend">
+      <span><span class="dot company"></span>Partner</span>
+      <span><span class="dot project"></span>Project</span>
+      <span><span class="dot skill"></span>Skill</span>
+      <span><span class="dot achievement"></span>Achievement</span>
+    </div>
+  </div>
+
+  <div id="graph-stage" data-base={BASE} data-src={href('api/graph.json')}>
+    <svg id="graph-svg" width="100%" height="100%" role="img" aria-label="Knowledge graph"></svg>
+  </div>
+  <p class="faint" style="margin-top:.6rem;font-size:.85rem">Prefer raw data? <a class="mono" href={href('api/graph.json')}>graph.json</a> · <a class="mono" href={href('llms-full.txt')}>llms-full.txt</a></p>
+
+  <script is:inline>
+    (function () {
+      const stage = document.getElementById('graph-stage');
+      const svg = document.getElementById('graph-svg');
+      const BASE = stage.dataset.base;
+      const SVGNS = 'http://www.w3.org/2000/svg';
+      function palette() {
+        const cs = getComputedStyle(document.documentElement);
+        const g = (n) => cs.getPropertyValue(n).trim();
+        return {
+          company: g('--c-company'), project: g('--c-project'), skill: g('--c-skill'), achievement: g('--c-achievement'),
+          edge: g('--graph-edge'), edgeHi: g('--graph-edge-hi'), stroke: g('--node-stroke'), label: g('--label'),
+        };
+      }
+      let COL = palette();
+
+      fetch(stage.dataset.src).then((r) => r.json()).then((data) => init(data));
+
+      function init(data) {
+        const W = stage.clientWidth, H = stage.clientHeight;
+        const nodes = data.nodes.map((n) => ({ ...n, x: W / 2 + (Math.random() - 0.5) * W * 0.6, y: H / 2 + (Math.random() - 0.5) * H * 0.6, vx: 0, vy: 0 }));
+        const index = new Map(nodes.map((n) => [n.id, n]));
+        const edges = data.edges.map((e) => ({ s: index.get(e.source), t: index.get(e.target) })).filter((e) => e.s && e.t);
+        const adj = new Map(nodes.map((n) => [n.id, new Set()]));
+        edges.forEach((e) => { adj.get(e.s.id).add(e.t.id); adj.get(e.t.id).add(e.s.id); });
+
+        // viewport transform
+        let tx = 0, ty = 0, scale = 1;
+        const root = document.createElementNS(SVGNS, 'g');
+        const gEdges = document.createElementNS(SVGNS, 'g');
+        const gNodes = document.createElementNS(SVGNS, 'g');
+        root.append(gEdges, gNodes);
+        svg.append(root);
+        const applyT = () => root.setAttribute('transform', `translate(${tx},${ty}) scale(${scale})`);
+
+        // build DOM
+        const edgeEls = edges.map((e) => {
+          const l = document.createElementNS(SVGNS, 'line');
+          l.setAttribute('stroke', COL.edge); l.setAttribute('stroke-width', '1');
+          gEdges.appendChild(l); return l;
+        });
+        const nodeEls = nodes.map((n) => {
+          const g = document.createElementNS(SVGNS, 'g');
+          g.style.cursor = 'pointer';
+          const r = 5 + Math.min(9, n.degree);
+          const c = document.createElementNS(SVGNS, 'circle');
+          c.setAttribute('r', r); c.setAttribute('fill', COL[n.type] || '#888');
+          c.setAttribute('stroke', COL.stroke); c.setAttribute('stroke-width', '1.5');
+          const label = document.createElementNS(SVGNS, 'text');
+          label.textContent = n.label;
+          label.setAttribute('x', r + 4); label.setAttribute('y', 4);
+          label.setAttribute('font-size', '11'); label.setAttribute('fill', COL.label);
+          label.setAttribute('font-family', 'system-ui, sans-serif');
+          label.style.pointerEvents = 'none';
+          if (n.degree < 3) label.style.opacity = '0';
+          g.append(c, label);
+          g._node = n; g._circle = c; g._label = label; g._r = r;
+          g.addEventListener('click', (ev) => { if (!g._dragged) location.href = `${BASE}/${n.type}/${n.id}/`; });
+          g.addEventListener('mouseenter', () => highlight(n.id));
+          g.addEventListener('mouseleave', () => highlight(null));
+          gNodes.appendChild(g); return g;
+        });
+
+        function highlight(id) {
+          nodeEls.forEach((g) => {
+            const on = id == null || g._node.id === id || adj.get(id).has(g._node.id);
+            g.style.opacity = on ? '1' : '0.15';
+            g._label.style.opacity = (id != null && on) || (id == null && g._node.degree >= 3) ? '1' : (g._node.degree < 3 ? '0' : '1');
+          });
+          edgeEls.forEach((l, i) => {
+            const e = edges[i];
+            const on = id == null || e.s.id === id || e.t.id === id;
+            l.setAttribute('stroke', on && id != null ? COL.edgeHi : COL.edge);
+            l.style.opacity = id == null || on ? '1' : '0.1';
+          });
+        }
+
+        function recolor() {
+          COL = palette();
+          nodeEls.forEach((g) => {
+            g._circle.setAttribute('fill', COL[g._node.type] || '#888');
+            g._circle.setAttribute('stroke', COL.stroke);
+            g._label.setAttribute('fill', COL.label);
+          });
+          edgeEls.forEach((l) => l.setAttribute('stroke', COL.edge));
+        }
+        window.addEventListener('themechange', recolor);
+
+        // force simulation
+        let alpha = 1;
+        const K = 90; // ideal spring length
+        function tick() {
+          const cx = W / 2, cy = H / 2;
+          for (let i = 0; i < nodes.length; i++) {
+            const a = nodes[i];
+            a.vx += (cx - a.x) * 0.002 * alpha;
+            a.vy += (cy - a.y) * 0.002 * alpha;
+            for (let j = i + 1; j < nodes.length; j++) {
+              const b = nodes[j];
+              let dx = a.x - b.x, dy = a.y - b.y;
+              let d2 = dx * dx + dy * dy || 0.01;
+              const f = (2200 * alpha) / d2;
+              const d = Math.sqrt(d2);
+              const ux = dx / d, uy = dy / d;
+              a.vx += ux * f; a.vy += uy * f;
+              b.vx -= ux * f; b.vy -= uy * f;
+            }
+          }
+          for (const e of edges) {
+            let dx = e.t.x - e.s.x, dy = e.t.y - e.s.y;
+            const d = Math.sqrt(dx * dx + dy * dy) || 0.01;
+            const f = ((d - K) / d) * 0.05 * alpha;
+            const fx = dx * f, fy = dy * f;
+            if (!e.s._fixed) { e.s.vx += fx; e.s.vy += fy; }
+            if (!e.t._fixed) { e.t.vx -= fx; e.t.vy -= fy; }
+          }
+          for (const n of nodes) {
+            if (n._fixed) { n.vx = 0; n.vy = 0; continue; }
+            n.vx *= 0.85; n.vy *= 0.85;
+            n.x += n.vx; n.y += n.vy;
+          }
+          render();
+          alpha *= 0.985;
+          if (alpha > 0.02) requestAnimationFrame(tick);
+        }
+        function render() {
+          for (let i = 0; i < edges.length; i++) {
+            const e = edges[i], l = edgeEls[i];
+            l.setAttribute('x1', e.s.x); l.setAttribute('y1', e.s.y);
+            l.setAttribute('x2', e.t.x); l.setAttribute('y2', e.t.y);
+          }
+          for (const g of nodeEls) g.setAttribute('transform', `translate(${g._node.x},${g._node.y})`);
+        }
+        tick();
+
+        // drag nodes
+        let drag = null, dragMoved = false;
+        function clientToWorld(ev) {
+          const rect = svg.getBoundingClientRect();
+          return { x: (ev.clientX - rect.left - tx) / scale, y: (ev.clientY - rect.top - ty) / scale };
+        }
+        nodeEls.forEach((g) => {
+          g.addEventListener('pointerdown', (ev) => {
+            ev.stopPropagation(); drag = g; g._dragged = false; dragMoved = false;
+            g._node._fixed = true; g.setPointerCapture(ev.pointerId);
+          });
+        });
+        svg.addEventListener('pointermove', (ev) => {
+          if (drag) {
+            const p = clientToWorld(ev);
+            drag._node.x = p.x; drag._node.y = p.y; dragMoved = true; drag._dragged = true;
+            alpha = Math.max(alpha, 0.3); render();
+            if (alpha < 0.025) tick();
+          } else if (panning) {
+            tx = panStart.tx + (ev.clientX - panStart.x); ty = panStart.ty + (ev.clientY - panStart.y); applyT();
+          }
+        });
+        svg.addEventListener('pointerup', () => { if (drag) { drag._node._fixed = false; drag = null; } panning = false; });
+
+        // pan + zoom on background
+        let panning = false, panStart = null;
+        svg.addEventListener('pointerdown', (ev) => { panning = true; panStart = { x: ev.clientX, y: ev.clientY, tx, ty }; });
+        stage.addEventListener('wheel', (ev) => {
+          ev.preventDefault();
+          const rect = svg.getBoundingClientRect();
+          const mx = ev.clientX - rect.left, my = ev.clientY - rect.top;
+          const factor = ev.deltaY < 0 ? 1.12 : 0.89;
+          const ns = Math.min(3, Math.max(0.3, scale * factor));
+          tx = mx - (mx - tx) * (ns / scale); ty = my - (my - ty) * (ns / scale);
+          scale = ns; applyT();
+        }, { passive: false });
+
+        // search filter
+        const search = document.getElementById('graph-search');
+        search.addEventListener('input', () => {
+          const q = search.value.trim().toLowerCase();
+          nodeEls.forEach((g) => {
+            const hit = !q || g._node.label.toLowerCase().includes(q) || g._node.type.includes(q);
+            g.style.opacity = hit ? '1' : '0.12';
+            g._label.style.opacity = q && hit ? '1' : (g._node.degree < 3 ? '0' : '1');
+          });
+        });
+      }
+    })();
+  </script>
+</Base>

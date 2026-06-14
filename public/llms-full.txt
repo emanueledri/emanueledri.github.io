@@ -1,0 +1,93 @@
+# Emanuele Dri: full profile
+
+I am a quantum-computing researcher working at the intersection of quantum algorithms and real industrial problems, most of all in finance. Since November 2024 I have been a Senior Researcher at Fondazione LINKS in Turin; I hold a PhD in Computer and Control Engineering from Politecnico di Torino, awarded cum laude (research completed November 2024, thesis defended September 2025), where I also earned a PhD Quality Award.
+
+My work follows one thread across three tracks: engaging with industrial partners to scope problems, contributing to the quantum-algorithms literature, and operating real hardware. On the research side I have worked on quantum credit-risk analysis, derivative pricing, quantum PCA, quantum reservoir computing, and quantum-circuit reliability. On the infrastructure side I help operate Lagrange, an IQM Spark and Italy's first publicly accessible quantum computer, and study hybrid quantum-HPC integration.
+
+Alongside research I teach quantum computing at Politecnico di Torino, deliver corporate training, supervise MSc theses, and speak about quantum computing in finance to technical and non-technical audiences alike.
+
+Contact: emanuele.dri@linksfoundation.com
+
+## Publications
+- [preprint] Digital Quantum Reservoir Computing for ATM Time Series Prediction. arXiv:2606.04686. (Co-author (preprint))
+- [preprint] Lagrange: Operating Italy's First Publicly-Accessible Quantum Computer for Research and Education. arXiv:2604.21695. (Co-author (preprint))
+- [preprint] Three Ways to Share a QPU: Scheduling Strategies for Hybrid Quantum-HPC Applications. arXiv:2604.14955. (Co-author (preprint))
+- [conference] Autocallable Options Pricing with Integration-Based Exponential Amplitude Loading. IEEE International Conference on Quantum Computing and Engineering (QCE) 2025, pp. 2459–2469 · DOI 10.1109/QCE65121.2025.00267 DOI: 10.1109/QCE65121.2025.00267. (Co-author)
+- [conference] Implementing Credit Risk Analysis with Quantum Singular Value Transformation. IEEE International Conference on Quantum Computing and Engineering (QCE) 2025, pp. 2228–2237 · DOI 10.1109/QCE65121.2025.00243 DOI: 10.1109/QCE65121.2025.00243. (Co-author)
+- [conference] Quantum Amplitude Loading for Rainbow Options Pricing. IEEE International Conference on Quantum Computing and Engineering (QCE) 2024, pp. 211–220 · DOI 10.1109/QCE60285.2024.00034 DOI: 10.1109/QCE60285.2024.00034. (Co-author)
+- [journal] Quantum Computing in Finance: The Intesa Sanpaolo Experience. IEEE Engineering Management Review, vol. 52, no. 2, pp. 9–15 · DOI 10.1109/EMR.2024.3373796 DOI: 10.1109/EMR.2024.3373796. (Co-author)
+- [journal] Understanding Logical-Shift Error Propagation in Quanvolutional Neural Networks. IEEE Transactions on Quantum Engineering (TQE), vol. 5, 2024, Art. no. 3100914 · DOI 10.1109/TQE.2024.3372880 DOI: 10.1109/TQE.2024.3372880. (Co-author)
+- [journal] A More General Quantum Credit Risk Analysis Framework. Entropy 2023, 25(4), 593, MDPI · DOI 10.3390/e25040593 DOI: 10.3390/e25040593. (First & corresponding author)
+- [conference] Towards An End-To-End Approach For Quantum Principal Component Analysis. IEEE International Conference on Quantum Computing and Engineering (QCE / Quantum Week) 2023, pp. 4–9 · DOI 10.1109/QCE57702.2023.10175 DOI: 10.1109/QCE57702.2023.10175. (First author)
+- [conference] QuFI: a Quantum Fault Injector to Measure the Reliability of Qubits and Quantum Circuits. 52nd Annual IEEE/IFIP International Conference on Dependable Systems and Networks (DSN), pp. 137–149 · DOI 10.1109/DSN53405.2022.00025 DOI: 10.1109/DSN53405.2022.00025. (Co-author)
+- [conference] Understanding the Impact of Cutting in Quantum Circuits Reliability to Transient Faults. IEEE 28th International Symposium on On-Line Testing and Robust System Design (IOLTS) 2022 · DOI 10.1109/IOLTS56730.2022.9897308 DOI: 10.1109/IOLTS56730.2022.9897308. (Co-author)
+
+
+## Projects
+- Lagrange Quantum Computer: A modular middleware layer (plugin architecture cleanly separating vendor-specific logic from site-specific policies) that filled the gap left by the vendor's authentication-only software: - Project-based billing and quota/fairness enforcement - Reservation-aware scheduling and identity federation across partner institutions - Per-user fairness policies; intercepts API calls via a proxy without modifying vendor client software
+- Quantum Compilation Traineeship at ENSTA: Complements Emanuele's QAE-centred research (Quantum Credit Risk Analysis, Quantum Derivative Pricing) with circuit-compilation / resource-optimization expertise, directly relevant to making those algorithms hardware-feasible.
+- Quantum Computing Corporate Training: Establishes Emanuele as a quantum-computing trainer for industry and external institutions (incl. international, HES-SO Geneva), monetizing LINKS' expertise and the Lagrange machine. Complements his academic teaching (Teaching at Politecnico di Torino).
+- Quantum Credit Risk Analysis: A quantum CRA framework that maps the cumulative distribution of portfolio loss to a Hermitian operator estimated with Iterative Quantum Amplitude Estimation (IQAE), then locates VaR via bisection search. Two generational improvements over the state of the art:
+- Quantum Derivative Pricing: 
+- Quantum HPC Scheduling: Three distinct HPC-QC resource-scheduling methodologies, validated on production HPC clusters and real quantum hardware: - Time-based multiplexing, best for classical-quantum-imbalanced workloads (reduces cluster-level execution time). - Dynamic / malleable resource management, optimizes classical resource utilization. - Workflow decomposition, best for evenly balanced quantum/classical jobs.
+- Quantum Principal Component Analysis: 
+- Quantum Reservoir Computing for Finance: 
+- QuFI Quantum Fault Injector: QuFI was later ported to PennyLane (vendor-agnostic, QML-oriented) and applied to study logical-shift error propagation in Quanvolutional Neural Networks, a 13.3-billion-injection campaign on MNIST / Fashion-MNIST. See Quanvolutional Neural Network Error Propagation Paper / QNN Error Propagation TQE 2024 Publication. This extended the tool from standard benchmark circuits into quantum machine learning (Quantum Machine Learning).
+- Reale Mutua Quantum Use Case: 
+- SCENARIO X Quantum Finance Consulting: Emanuele's first documented independent/freelance consulting engagement, evidence of demand for his quantum-finance skills beyond academia, and of his ability to deliver to an external commercial client.
+- Teaching at Politecnico di Torino: 
+- TIM Quantum Computing Scouting: Three streams (2023 annex): 1. Scouting Modelling for Quantum Computing, maturity of algorithm models (optimization, graphs, scheduling) and Telco applicability. 2. Use Cases in Telco, quantum / quantum-inspired applications, with a 2023 focus on a quantum-inspired localization algorithm (feasibility → hybrid classical/quantum prototype, possibly edge-deployable). 3. AI & Quantum Computing, maturity of QC for ML/AI (QBoost, quantum SVM, etc.) and Telco use-case selection.
+- Toshiba Quantum-Inspired Portfolio Optimization: Combines Emanuele's quantum-finance expertise with quantum-inspired optimization (QUBO/Ising) on a commercial solver, for a major Japanese technology client, broadening beyond gate-model quantum into quantum-inspired methods.
+
+
+## Skills
+- Classiq: Practiced within Quantum Derivative Pricing · with Classiq Technologies. Related: Quantum Computing, Quantum Finance, Qiskit (alternative SDK).
+- Qiskit: Practiced within Quantum Credit Risk Analysis, Quantum Principal Component Analysis, and QuFI Quantum Fault Injector · enabled by IBM Italia. Related: Quantum Computing, Quantum Amplitude Estimation, Quantum Reliability, Quantum Machine Learning.
+- Quantum Amplitude Estimation: Practiced within Quantum Credit Risk Analysis. Related: Quantum Computing, Qiskit, Quantum Finance.
+- Quantum Computing: Practiced within Quantum Credit Risk Analysis · Quantum Principal Component Analysis · Quantum Derivative Pricing · Quantum HPC Scheduling · Lagrange Quantum Computer · Quantum Reservoir Computing for Finance · Quantum Compilation Traineeship at ENSTA · QuFI Quantum Fault Injector · Politecnico di Torino · Fondazione LINKS · ENSTA · IBM Italia. Related: Qiskit, Classiq, Quantum Amplitude Estimation, Quantum Finance, Quantum Reliability, Quantum Machine Learning, Quantum-HPC Integration.
+- Quantum Finance: Practiced within Quantum Credit Risk Analysis, Quantum Principal Component Analysis, Quantum Derivative Pricing, and Quantum Reservoir Computing for Finance · domain grounding from Intesa Sanpaolo. Related: Quantum Amplitude Estimation, Quantum Computing, Quantum Machine Learning, Classiq.
+- Quantum Machine Learning: Practiced within Quantum Principal Component Analysis, Quantum Reservoir Computing for Finance, and the QNN reliability work (QuFI Quantum Fault Injector) · Fondazione LINKS · Politecnico di Torino. Related: Quantum Computing, Qiskit, Quantum Reliability, Quantum Finance.
+- Quantum Reliability: Practiced within QuFI Quantum Fault Injector · Politecnico di Torino. Related: Quantum Computing, Qiskit, Quantum Machine Learning.
+- Quantum-HPC Integration: Practiced within Quantum HPC Scheduling and Lagrange Quantum Computer · Fondazione LINKS. Related: Quantum Computing.
+- Teaching: Practiced within Teaching at Politecnico di Torino, Quantum Computing Corporate Training · Politecnico di Torino · Fondazione LINKS. Related: Quantum Computing, Qiskit.
+
+
+## Partners & affiliations
+- CINECA · National supercomputing / HPC consortium (research partner)
+- Classiq Technologies · Quantum-software company (research collaborator / platform vendor)
+- Credito Emiliano · Bank / financial institution (outreach contact), Credem (Credito Emiliano S.p.A.)
+- ENSTA · Engineering grande école / research institution (traineeship host)
+- Fincantieri · Shipbuilding / industrial group (training client)
+- Fondazione LINKS · Research foundation / institution
+- HES-SO · University of applied sciences (training client)
+- IBM Italia · Technology company (industry research partner)
+- INRiM · National metrology research institute (research partner)
+- Intesa Sanpaolo · Bank / financial institution (industry research partner), largest bank in Italy
+- Politecnico di Torino · University / research institution
+- Reale Mutua · Insurance company (industry client)
+- SCENARIO X · Quantum-finance deeptech company (consulting client / research collaborator)
+- TIM · Telecommunications company (industry research partner), Telecom Italia S.p.A.
+- Toshiba Digital Solutions · Technology corporation (joint-research client)
+
+
+## Awards & milestones
+- PhD Quality Award 2024 (October 2024)
+- PhD in Quantum Computing (Research completed Nov 2024; title awarded September 2025 (thesis defence))
+
+
+## Certifications
+- IBM Qiskit Developer Certification (25 August 2023)
+- Qiskit Advocate (October 2023)
+- Womanium Quantum Hardware Certificate (2023)
+- Qiskit Global Summer School 2022 (August 2022)
+
+
+## Talks & tutorials
+- Officine Credem Invited Talk (24 June 2024)
+- Quantum Computing Reliability Tutorial DSN-S 2023 (2023)
+
+
+## Teaching & supervision
+- Teaching Excellence at Politecnico
+- MSc Thesis Supervision
+

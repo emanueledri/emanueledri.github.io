@@ -1,0 +1,44 @@
+---
+import { href, site } from '../site';
+const { links } = site.profile;
+const human = [
+  { label: 'Publications', p: 'publications/' },
+  { label: 'Projects', p: 'projects/' },
+  { label: 'Skills', p: 'skills/' },
+  { label: 'Knowledge graph', p: 'graph/' },
+];
+const ai = [
+  { label: 'llms.txt', u: href('llms.txt') },
+  { label: 'llms-full.txt', u: href('llms-full.txt') },
+  { label: 'Graph API (JSON)', u: href('api/graph.json') },
+];
+const social = Object.entries(links).filter(([, v]) => v);
+---
+<footer class="site-footer">
+  <div class="wrap-wide">
+    <div class="cols">
+      <div>
+        <h4>For humans</h4>
+        <ul>
+          {human.map((i) => <li><a href={href(i.p)}>{i.label}</a></li>)}
+          {social.map(([k, v]) => (
+            <li><a href={k === 'email' ? `mailto:${v}` : v}>{k === 'email' ? v : k}</a></li>
+          ))}
+        </ul>
+      </div>
+      <div>
+        <h4>For AI agents</h4>
+        <ul>
+          {ai.map((i) => <li><a class="mono" href={i.u}>{i.label}</a></li>)}
+        </ul>
+        <p class="faint" style="margin-top:1rem;font-size:.85rem">
+          This site is generated from a personal career knowledge graph. The endpoints
+          above expose the same content in machine-readable form.
+        </p>
+      </div>
+    </div>
+    <p class="faint" style="margin-top:2rem;font-size:.82rem">
+      © {new Date().getFullYear()} {site.profile.name} · Built with Astro from a knowledge graph.
+    </p>
+  </div>
+</footer>
