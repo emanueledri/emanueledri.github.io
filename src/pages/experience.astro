@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import { site, entityUrl } from '../site';
-const { companies, awards, certifications, talks, teaching, supervision } = site;
+const { companies, awards, certifications, talks, teaching, supervision, service } = site;
 const block = (items: typeof awards) => items.filter(Boolean);
 ---
 <Base title="Experience" description="Affiliations, education, awards, certifications, talks and teaching.">
@@ -43,6 +43,15 @@ const block = (items: typeof awards) => items.filter(Boolean);
     <ul style="list-style:none;padding:0;display:grid;gap:10px">
       {[...block(teaching), ...block(supervision)].map((t) => (
         <li><a href={entityUrl('achievement', t.slug)} style="font-weight:600">{t.title}</a></li>
+      ))}
+    </ul>
+  </section>
+
+  <section>
+    <h2>Community service</h2>
+    <ul style="list-style:none;padding:0;display:grid;gap:10px">
+      {block(service).map((s) => (
+        <li><a href={entityUrl('achievement', s.slug)} style="font-weight:600">{s.title}</a>{s.date && <span class="faint"> · {s.date}</span>}{s.summary && <p class="sum" style="margin:.15rem 0 0">{s.summary}</p>}</li>
       ))}
     </ul>
   </section>

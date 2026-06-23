@@ -33,6 +33,7 @@ export interface SiteData {
   talks: Entity[];
   supervision: Entity[];
   teaching: Entity[];
+  service: Entity[];
   entities: Record<string, Entity>;
   graph: { nodes: { id: string; label: string; type: EntityType; degree: number }[]; edges: { source: string; target: string }[] };
 }

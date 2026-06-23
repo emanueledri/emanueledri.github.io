@@ -232,7 +232,7 @@
       "id": "autocallable-options-qce-2025-publication",
       "label": "Autocallable Options QCE 2025 Publication",
       "type": "achievement",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "circuit-cutting-reliability-iolts-2022-publication",
@@ -244,13 +244,25 @@
       "id": "credit-risk-qsvt-qce-2025-publication",
       "label": "Credit Risk QSVT QCE 2025 Publication",
       "type": "achievement",
-      "degree": 6
+      "degree": 7
+    },
+    {
+      "id": "euro-par-2026-q-works-pc-member",
+      "label": "Euro-Par 2026 Q-WORKS PC Member",
+      "type": "achievement",
+      "degree": 1
     },
     {
       "id": "ibm-qiskit-developer-certification",
       "label": "IBM Qiskit Developer Certification",
       "type": "achievement",
       "degree": 2
+    },
+    {
+      "id": "ieee-qce-2026-reviewer",
+      "label": "IEEE QCE 2026 Reviewer",
+      "type": "achievement",
+      "degree": 5
     },
     {
       "id": "lagrange-arxiv-2026",
@@ -328,7 +340,7 @@
       "id": "quantum-pca-qce-2023-publication",
       "label": "Quantum PCA QCE 2023 Publication",
       "type": "achievement",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "quantum-reservoir-computing-atm-arxiv-2026",
@@ -340,7 +352,7 @@
       "id": "rainbow-options-qce-2024-publication",
       "label": "Rainbow Options QCE 2024 Publication",
       "type": "achievement",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "teaching-excellence-at-politecnico",
@@ -1281,6 +1293,26 @@
     {
       "source": "credit-risk-qsvt-qce-2025-publication",
       "target": "quantum-cra-framework-publication"
+    },
+    {
+      "source": "euro-par-2026-q-works-pc-member",
+      "target": "ieee-qce-2026-reviewer"
+    },
+    {
+      "source": "ieee-qce-2026-reviewer",
+      "target": "autocallable-options-qce-2025-publication"
+    },
+    {
+      "source": "ieee-qce-2026-reviewer",
+      "target": "credit-risk-qsvt-qce-2025-publication"
+    },
+    {
+      "source": "ieee-qce-2026-reviewer",
+      "target": "rainbow-options-qce-2024-publication"
+    },
+    {
+      "source": "ieee-qce-2026-reviewer",
+      "target": "quantum-pca-qce-2023-publication"
     },
     {
       "source": "lagrange-arxiv-2026",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-06-14T08:14:51.309Z",
+  "generatedAt": "2026-06-23T07:26:44.251Z",
   "profile": {
     "name": "Emanuele Dri",
     "title": "Quantum Computing Researcher",
@@ -1015,6 +1015,43 @@
       "updated": "Wed Jun 10 2026 02:00:00 GMT+0200 (Central European Summer Time)",
       "date": "A.Y. 2022/23 → 2025/26",
       "year": 2022
+    }
+  ],
+  "service": [
+    {
+      "id": "euro-par-2026-q-works-pc-member",
+      "slug": "euro-par-2026-q-works-pc-member",
+      "type": "achievement",
+      "title": "Euro-Par 2026 Q-WORKS PC Member",
+      "tags": [
+        "service",
+        "program-committee",
+        "euro-par",
+        "workshop",
+        "quantum-hpc",
+        2026
+      ],
+      "summary": "Selected as a Program Committee (PC) member for the Q-WORKS workshop at Euro-Par 2026, a workshop co-located with the Euro-Par international conference on parallel and distributed computing, focused on the intersection of quantum computing and HPC workflows, resource allocation, and scheduling.",
+      "updated": "Tue Jun 23 2026 02:00:00 GMT+0200 (Central European Summer Time)",
+      "date": "",
+      "year": 2026
+    },
+    {
+      "id": "ieee-qce-2026-reviewer",
+      "slug": "ieee-qce-2026-reviewer",
+      "type": "achievement",
+      "title": "IEEE QCE 2026 Reviewer",
+      "tags": [
+        "service",
+        "reviewer",
+        "ieee",
+        "conference",
+        2026
+      ],
+      "summary": "Invited as a reviewer for the IEEE Quantum Week 2026 (QCE 2026) conference, evaluating submitted technical papers in quantum computing and engineering.",
+      "updated": "Tue Jun 23 2026 02:00:00 GMT+0200 (Central European Summer Time)",
+      "date": "",
+      "year": 2026
     }
   ],
   "entities": {
@@ -3802,6 +3839,11 @@
           "slug": "quantum-derivative-pricing",
           "title": "Quantum Derivative Pricing",
           "type": "project"
+        },
+        {
+          "slug": "ieee-qce-2026-reviewer",
+          "title": "IEEE QCE 2026 Reviewer",
+          "type": "achievement"
         }
       ],
       "body": null
@@ -3895,8 +3937,37 @@
           "type": "achievement"
         },
         {
+          "slug": "ieee-qce-2026-reviewer",
+          "title": "IEEE QCE 2026 Reviewer",
+          "type": "achievement"
+        },
+        {
           "slug": "phd-in-quantum-computing",
           "title": "PhD in Quantum Computing",
+          "type": "achievement"
+        }
+      ],
+      "body": null
+    },
+    "euro-par-2026-q-works-pc-member": {
+      "id": "euro-par-2026-q-works-pc-member",
+      "slug": "euro-par-2026-q-works-pc-member",
+      "type": "achievement",
+      "title": "Euro-Par 2026 Q-WORKS PC Member",
+      "tags": [
+        "service",
+        "program-committee",
+        "euro-par",
+        "workshop",
+        "quantum-hpc",
+        2026
+      ],
+      "summary": "Selected as a Program Committee (PC) member for the Q-WORKS workshop at Euro-Par 2026, a workshop co-located with the Euro-Par international conference on parallel and distributed computing, focused on the intersection of quantum computing and HPC workflows, resource allocation, and scheduling.",
+      "updated": "Tue Jun 23 2026 02:00:00 GMT+0200 (Central European Summer Time)",
+      "connections": [
+        {
+          "slug": "ieee-qce-2026-reviewer",
+          "title": "IEEE QCE 2026 Reviewer",
           "type": "achievement"
         }
       ],
@@ -3927,6 +3998,49 @@
           "slug": "qiskit",
           "title": "Qiskit",
           "type": "skill"
+        }
+      ],
+      "body": null
+    },
+    "ieee-qce-2026-reviewer": {
+      "id": "ieee-qce-2026-reviewer",
+      "slug": "ieee-qce-2026-reviewer",
+      "type": "achievement",
+      "title": "IEEE QCE 2026 Reviewer",
+      "tags": [
+        "service",
+        "reviewer",
+        "ieee",
+        "conference",
+        2026
+      ],
+      "summary": "Invited as a reviewer for the IEEE Quantum Week 2026 (QCE 2026) conference, evaluating submitted technical papers in quantum computing and engineering.",
+      "updated": "Tue Jun 23 2026 02:00:00 GMT+0200 (Central European Summer Time)",
+      "connections": [
+        {
+          "slug": "euro-par-2026-q-works-pc-member",
+          "title": "Euro-Par 2026 Q-WORKS PC Member",
+          "type": "achievement"
+        },
+        {
+          "slug": "autocallable-options-qce-2025-publication",
+          "title": "Autocallable Options QCE 2025 Publication",
+          "type": "achievement"
+        },
+        {
+          "slug": "credit-risk-qsvt-qce-2025-publication",
+          "title": "Credit Risk QSVT QCE 2025 Publication",
+          "type": "achievement"
+        },
+        {
+          "slug": "rainbow-options-qce-2024-publication",
+          "title": "Rainbow Options QCE 2024 Publication",
+          "type": "achievement"
+        },
+        {
+          "slug": "quantum-pca-qce-2023-publication",
+          "title": "Quantum PCA QCE 2023 Publication",
+          "type": "achievement"
         }
       ],
       "body": null
@@ -4430,6 +4544,11 @@
           "type": "project"
         },
         {
+          "slug": "ieee-qce-2026-reviewer",
+          "title": "IEEE QCE 2026 Reviewer",
+          "type": "achievement"
+        },
+        {
           "slug": "intesa-sanpaolo",
           "title": "Intesa Sanpaolo",
           "type": "company"
@@ -4508,6 +4627,11 @@
           "slug": "quantum-derivative-pricing",
           "title": "Quantum Derivative Pricing",
           "type": "project"
+        },
+        {
+          "slug": "ieee-qce-2026-reviewer",
+          "title": "IEEE QCE 2026 Reviewer",
+          "type": "achievement"
         }
       ],
       "body": null
@@ -4840,7 +4964,7 @@
         "id": "autocallable-options-qce-2025-publication",
         "label": "Autocallable Options QCE 2025 Publication",
         "type": "achievement",
-        "degree": 5
+        "degree": 6
       },
       {
         "id": "circuit-cutting-reliability-iolts-2022-publication",
@@ -4852,13 +4976,25 @@
         "id": "credit-risk-qsvt-qce-2025-publication",
         "label": "Credit Risk QSVT QCE 2025 Publication",
         "type": "achievement",
-        "degree": 6
+        "degree": 7
+      },
+      {
+        "id": "euro-par-2026-q-works-pc-member",
+        "label": "Euro-Par 2026 Q-WORKS PC Member",
+        "type": "achievement",
+        "degree": 1
       },
       {
         "id": "ibm-qiskit-developer-certification",
         "label": "IBM Qiskit Developer Certification",
         "type": "achievement",
         "degree": 2
+      },
+      {
+        "id": "ieee-qce-2026-reviewer",
+        "label": "IEEE QCE 2026 Reviewer",
+        "type": "achievement",
+        "degree": 5
       },
       {
         "id": "lagrange-arxiv-2026",
@@ -4936,7 +5072,7 @@
         "id": "quantum-pca-qce-2023-publication",
         "label": "Quantum PCA QCE 2023 Publication",
         "type": "achievement",
-        "degree": 4
+        "degree": 5
       },
       {
         "id": "quantum-reservoir-computing-atm-arxiv-2026",
@@ -4948,7 +5084,7 @@
         "id": "rainbow-options-qce-2024-publication",
         "label": "Rainbow Options QCE 2024 Publication",
         "type": "achievement",
-        "degree": 4
+        "degree": 5
       },
       {
         "id": "teaching-excellence-at-politecnico",
@@ -5889,6 +6025,26 @@
       {
         "source": "credit-risk-qsvt-qce-2025-publication",
         "target": "quantum-cra-framework-publication"
+      },
+      {
+        "source": "euro-par-2026-q-works-pc-member",
+        "target": "ieee-qce-2026-reviewer"
+      },
+      {
+        "source": "ieee-qce-2026-reviewer",
+        "target": "autocallable-options-qce-2025-publication"
+      },
+      {
+        "source": "ieee-qce-2026-reviewer",
+        "target": "credit-risk-qsvt-qce-2025-publication"
+      },
+      {
+        "source": "ieee-qce-2026-reviewer",
+        "target": "rainbow-options-qce-2024-publication"
+      },
+      {
+        "source": "ieee-qce-2026-reviewer",
+        "target": "quantum-pca-qce-2023-publication"
       },
       {
         "source": "lagrange-arxiv-2026",

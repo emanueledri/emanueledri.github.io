@@ -233,6 +233,7 @@ function achievementKind(n) {
   if (hasTag(n, 'phd', 'doctorate', 'milestone')) return 'milestone';
   if (hasTag(n, 'supervision', 'mentoring')) return 'supervision';
   if (hasTag(n, 'teaching', 'student-evaluations', 'education')) return 'teaching';
+  if (hasTag(n, 'service', 'reviewer', 'program-committee')) return 'service';
   return 'other';
 }
 
@@ -333,6 +334,7 @@ const certifications = achievementsByKind('certification');
 const talks = achievementsByKind('talk');
 const supervision = achievementsByKind('supervision');
 const teaching = achievementsByKind('teaching');
+const service = achievementsByKind('service');
 
 /* graph: public nodes + edges between them (undirected, deduped) */
 const graphNodeSet = new Set(publicNodes.map((n) => n.slug));
@@ -407,6 +409,7 @@ const siteData = {
   talks,
   supervision,
   teaching,
+  service,
   entities,
   graph: { nodes: graphNodes, edges },
 };
@@ -461,6 +464,7 @@ ${section('Awards & milestones', awards, (a) => `- ${a.title}${a.date ? ` (${a.d
 ${section('Certifications', certifications, (c) => `- ${c.title}${c.date ? ` (${c.date})` : ''}`)}
 ${section('Talks & tutorials', talks, (t) => `- ${t.title}${t.date ? ` (${t.date})` : ''}`)}
 ${section('Teaching & supervision', [...teaching, ...supervision], (t) => `- ${t.title}`)}
+${section('Community service', service, (s) => `- ${s.title}${s.date ? ` (${s.date})` : ''}`)}
 `;
 fs.writeFileSync(path.join(SITE_ROOT, 'public', 'llms-full.txt'), full);
 
